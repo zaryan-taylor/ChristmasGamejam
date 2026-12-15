@@ -25,14 +25,12 @@ public class Playermovement : MonoBehaviour
             horizontal -= 5f;
             transform.Translate(new Vector3(horizontal * Time.deltaTime, 0, 0));
         }
-
         if (Input.GetKey(KeyCode.W))
         {
             float vertical = 1f;
             vertical += 5f;
             transform.Translate(new Vector3(0, vertical * Time.deltaTime, 0));
         }
-
     }
 }
 
