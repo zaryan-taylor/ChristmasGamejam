@@ -28,8 +28,8 @@ public class Playermovement : MonoBehaviour
 
         if (Input.GetKey(KeyCode.W))
         {
-            float vertical = 0f;
-            vertical += 4f;
+            float vertical = 1f;
+            vertical += 5f;
             transform.Translate(new Vector3(0, vertical * Time.deltaTime, 0));
         }
 
